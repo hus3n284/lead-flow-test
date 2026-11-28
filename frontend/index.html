@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - LeadFlow Intelligence</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="auth-box card">
+      <h1>LeadFlow</h1>
+      <p class="sub">Sign in to find and manage leads</p>
+
+      <div id="message" class="message"></div>
+
+      <form id="loginForm">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="you@example.com" required />
+
+        <label for="password">Password</label>
+        <input
+          type="password"
+          id="password"
+          placeholder="Your password"
+          required
+        />
+
+        <button type="submit" class="btn">Login</button>
+      </form>
+
+      <p class="switch">No account? <a href="register.html">Register</a></p>
+    </div>
+
+    <script src="js/mock_data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

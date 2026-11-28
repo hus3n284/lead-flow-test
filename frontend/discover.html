@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover - LeadFlow Intelligence</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <div class="container">
+      <h1>Discover businesses</h1>
+
+      <div class="card">
+        <form id="searchForm">
+          <div class="form-row">
+            <div>
+              <label for="industry">Industry</label>
+              <input
+                type="text"
+                id="industry"
+                list="industryList"
+                value="restaurant"
+                required
+              />
+              <datalist id="industryList">
+                <option value="restaurant"></option>
+                <option value="cafe"></option>
+              </datalist>
+            </div>
+            <div>
+              <label for="location">Location</label>
+              <input type="text" id="location" value="Nashik" required />
+            </div>
+            <div>
+              <label for="profile">Ideal customer profile</label>
+              <select id="profile"></select>
+            </div>
+            <div>
+              <button type="submit" class="btn" id="searchBtn">Search</button>
+            </div>
+          </div>
+        </form>
+      </div>
+
+      <div id="message" class="message"></div>
+
+      <div class="card">
+        <div id="resultCount" class="result-count"></div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Name</th>
+                <th>Category</th>
+                <th>Phone</th>
+                <th>Website</th>
+                <th>Rating</th>
+                <th>Score</th>
+                <th>Source</th>
+                <th></th>
+              </tr>
+            </thead>
+            <tbody id="resultsBody">
+              <tr>
+                <td colspan="8" class="empty">
+                  Run a search to see businesses.
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/mock_data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/discover.js"></script>
+  </body>
+</html>

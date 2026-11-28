@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - LeadFlow Intelligence</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <div class="container">
+      <h1>Dashboard</h1>
+      <div id="message" class="message"></div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-label">Total leads</div>
+          <div class="stat-value" id="statTotal">-</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">In progress</div>
+          <div class="stat-value" id="statActive">-</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Converted</div>
+          <div class="stat-value" id="statConverted">-</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Conversion rate</div>
+          <div class="stat-value" id="statRate">-</div>
+        </div>
+      </div>
+
+      <div id="emptyState" class="card empty" style="display: none">
+        No leads yet. Save some from the Discover page and your charts will
+        appear here.
+      </div>
+
+      <div class="chart-grid" id="chartGrid">
+        <div class="card">
+          <h2>Leads by status</h2>
+          <div class="chart-box"><canvas id="statusChart"></canvas></div>
+        </div>
+        <div class="card">
+          <h2>Leads by category</h2>
+          <div class="chart-box"><canvas id="categoryChart"></canvas></div>
+        </div>
+        <div class="card">
+          <h2>Leads by city</h2>
+          <div class="chart-box"><canvas id="cityChart"></canvas></div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="js/mock_data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

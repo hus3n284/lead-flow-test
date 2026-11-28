@@ -1,0 +1,41 @@
+source_id,name,category,address,city,phone,website,lat,lng,rating,review_count
+C001,Sai Palace Restaurant,restaurant,"College Road, Nashik",Nashik,+919800000001,,19.9975,73.7790,4.1,120
+C002,Hotel Sai Palace,restaurant,"College Rd, Nashik",Nashik,98000 00001,,19.9976,73.7791,4.0,35
+C003,Hotel Panchavati,restaurant,"Panchavati, Nashik",Nashik,+919800000002,panchavati.com,20.0063,73.7910,4.3,340
+C004,Spice Garden,restaurant,"Gangapur Road, Nashik",Nashik,+919800000003,,20.0110,73.7580,3.8,85
+C005,Spice Garden Family Restaurant,restaurant,"Gangapur Rd, Nashik",Nashik,0 98000 00003,,20.0111,73.7581,3.9,22
+C006,Tadka Dhaba,restaurant,"Mumbai Naka, Nashik",Nashik,+919800000004,,19.9890,73.8010,3.5,40
+C007,Tadka Dhaba & Restaurant,restaurant,"Mumbai Naka, Nashik",Nashik,,,19.9891,73.8011,3.6,12
+C008,Godavari Bhojanalaya,restaurant,"Ramkund Road, Nashik",Nashik,+919800000006,,20.0070,73.7920,4.0,150
+C009,Godavari Bhojnalay,restaurant,"Ramkund, Nashik",Nashik,098000-00006,,20.0071,73.7921,4.0,18
+C010,Urban Bites,restaurant,"Canada Corner, Nashik",Nashik,+919800000007,https://www.urbanbites.in/,19.9980,73.7700,4.4,400
+C011,Mama's Kitchen,restaurant,"Satpur, Nashik",Nashik,+919800000008,,20.0030,73.7350,3.9,60
+C012,Misal Junction,restaurant,"Nashik Road, Nashik",Nashik,+919800000009,,19.9580,73.8330,4.2,210
+C013,Shree Krishna Bhojan,restaurant,"Cidco, Nashik",Nashik,+919800000010,,19.9700,73.7650,3.7,55
+C014,Dhaba Express,restaurant,"Dindori Road, Nashik",Nashik,+919800000011,dhabaexpress.in,20.0200,73.7800,3.4,95
+C015,The Grand Thali,restaurant,"Indira Nagar, Nashik",Nashik,+919800000012,www.grandthali.com,19.9780,73.7950,4.5,520
+C016,Kokni Kitchen,restaurant,"Pathardi Phata, Nashik",Nashik,+919800000013,,19.9650,73.7600,3.6,48
+C017,Annapurna Veg,restaurant,"Gangapur Road, Nashik",Nashik,0253-2345678,,20.0090,73.7550,4.1,130
+C018,Chaitanya Family Restaurant,restaurant,"Sharanpur Road, Nashik",Nashik,+919800000014,,20.0000,73.7750,3.3,28
+C019,Rajwada Dining,restaurant,"Untwadi, Nashik",Nashik,+919800000015,rajwada.co.in,19.9920,73.7500,4.2,260
+C020,Biryani Hub,restaurant,"Old Agra Road, Nashik",Nashik,+919800000016,,19.9950,73.8100,3.9,70
+C021,Sai Sweets & Snacks,restaurant,"Nashik Road, Nashik",Nashik,+919800000017,,19.9560,73.8350,4.0,90
+C022,Wada Pav Point,restaurant,"Dwarka, Nashik",Nashik,+919800000018,,19.9990,73.8050,3.8,75
+C023,Saoji Spice,restaurant,"Pathardi Road, Nashik",Nashik,+919800000019,,19.9680,73.7580,,
+C024,Tandoor Tales,restaurant,"Gangapur Road, Nashik",Nashik,+919800000020,tandoortales.com,20.0130,73.7520,4.6,610
+C025,Malwani Katta,restaurant,"Mahatma Nagar, Nashik",Nashik,+919800000021,,20.0080,73.7700,3.7,64
+C026,Hotel Ganga Jamuna,restaurant,"Panchavati, Nashik",Nashik,+919800000022,,20.0050,73.7930,3.2,33
+C027,Nashik Tiffin Centre,restaurant,"Cidco, Nashik",Nashik,+919800000023,,19.9710,73.7670,,
+C028,Royal Biryani Darbar,restaurant,"Dwarka Circle, Nashik",Nashik,+919800000024,royalbiryani.in,19.9985,73.8040,4.3,300
+C029,The Coffee Corner,cafe,"College Road, Nashik",Nashik,+919800000005,coffeecorner.in,19.9990,73.7810,4.5,210
+C030,Coffee Corner,cafe,"College Rd, Nashik",Nashik,+919800000005,https://coffeecorner.in/,19.9991,73.7811,4.4,15
+C031,Brew Station,cafe,"Gangapur Road, Nashik",Nashik,+919800000025,,20.0100,73.7560,4.2,180
+C032,Chai Tapri Cafe,cafe,"Canada Corner, Nashik",Nashik,+919800000026,,19.9970,73.7710,3.9,52
+C033,Beans & Bites,cafe,"Indira Nagar, Nashik",Nashik,+919800000027,beansandbites.in,19.9770,73.7960,4.1,140
+C034,Cafe Mocha,cafe,"Cidco, Nashik",Nashik,+919800000028,,19.9720,73.7640,3.6,41
+C035,Glow Beauty Salon,salon,"Gangapur Road, Nashik",Nashik,+919800000029,,20.0095,73.7540,4.4,95
+C036,Style Studio,salon,"College Road, Nashik",Nashik,+919800000030,stylestudio.in,19.9960,73.7800,4.0,60
+C037,Kapil Hair Salon,salon,"Nashik Road, Nashik",Nashik,+919800000031,,19.9570,73.8340,3.5,25
+C038,Pune Misal House,restaurant,"Kothrud, Pune",Pune,+919800000032,,18.5074,73.8077,4.2,230
+C039,Shivaji Dining,restaurant,"Camp, Pune",Pune,+919800000033,shivajidining.in,18.5204,73.8567,4.0,310
+C040,Deccan Brew,cafe,"Deccan, Pune",Pune,+919800000034,,18.5167,73.8410,4.3,120

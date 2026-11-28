@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profiles - LeadFlow Intelligence</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div id="navbar"></div>
+
+    <div class="container">
+      <h1>Ideal customer profiles</h1>
+      <div id="message" class="message"></div>
+
+      <div class="card">
+        <h2>Create a profile</h2>
+        <p class="hint">
+          Tick the rules that describe your ideal customer. A higher weight
+          means that rule matters more. Scores are scaled to 0-100.
+        </p>
+
+        <form id="profileForm">
+          <label for="profileName">Profile name</label>
+          <input
+            type="text"
+            id="profileName"
+            placeholder="e.g. Restaurants without a website"
+            required
+          />
+
+          <div id="rulesContainer"></div>
+
+          <div class="total-weight" id="totalWeight"></div>
+          <button type="submit" class="btn">Save profile</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Your profiles</h2>
+        <div id="profileList"><div class="loading">Loading...</div></div>
+      </div>
+    </div>
+
+    <script src="js/mock_data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/common.js"></script>
+    <script src="js/profiles.js"></script>
+  </body>
+</html>
